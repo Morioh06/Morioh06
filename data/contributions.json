@@ -1,6 +1,6 @@
 {
   "username": "Morioh06",
-  "fetched_at": "2026-12-02T02:16:38+00:00",
+  "fetched_at": "2026-12-03T07:09:00+00:00",
   "days": [
     {
       "date": "2025-11-30",
@@ -1834,23 +1834,28 @@
     },
     {
       "date": "2026-12-01",
-      "count": 0,
-      "level": 0
+      "count": 1,
+      "level": 1
     },
     {
       "date": "2026-12-02",
+      "count": 5,
+      "level": 1
+    },
+    {
+      "date": "2026-12-03",
       "count": 0,
       "level": 0
     }
   ],
   "stats": {
-    "total": 656,
+    "total": 662,
     "best_day": {
       "date": "2026-10-16",
       "count": 37
     },
-    "current_streak": 0,
-    "longest_streak": 70,
+    "current_streak": 72,
+    "longest_streak": 72,
     "monthly": {
       "2025-11": 0,
       "2025-12": 0,
@@ -1865,7 +1870,7 @@
       "2026-09": 58,
       "2026-10": 267,
       "2026-11": 152,
-      "2026-12": 0
+      "2026-12": 6
     }
   }
 }
